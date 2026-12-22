@@ -1,0 +1,6 @@
+{
+  "name": "Everprint ERP & Cashflow Suite",
+  "description": "Enterprise ERP dashboard with sales order & invoice analytics, ageing charts, quotation management, interactive forecast calendar, and 3-month management cashflow intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
